@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    :root {
+        --branco: #dbdbdb;
+        --preto: #000000;
+    }
+    body {
+        margin: 20px 40px 0 40px;
+        background-color: var(--preto);
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+     button {
+        cursor: pointer;
+     }
+    header {
+      
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo p {
+        color: var(--branco);
+        font-size: 2rem;
+    }
+    nav button {
+
+        color: var(--branco);
+        background-color: var(--preto);
+        border: none;
+        font-size: 0.9em;
+        margin: 0 15px;
+        
+    }
+    .botoes button{
+      
+        padding: 10px 30px;
+        border-radius: 6px;
+        background-color: var(--preto);
+        color: var(--branco);
+        border: none;
+        margin: 0 7px;
+
+    }
+    .botoes .cart {
+
+        background-color: rgb(224, 37, 37);
+    }
+    .botoes .sign {
+
+        border: 1px solid var(--branco);
+    }
+    
